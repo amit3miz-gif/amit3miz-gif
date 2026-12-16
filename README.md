@@ -2,9 +2,11 @@
 
 # Amit Mizrahi
 
-**B.Sc. in Bioinformatics | Data, Technology & Research | Incoming MBA Student**
+**Data Analyst | SQL · Python · Statistics · A/B Testing**
 
-[LinkedIn](https://www.linkedin.com/in/amit-mizrahi-881615273/) · [Lung Cancer Survival Project](https://github.com/amit3miz-gif/Lung-cancer-survival) · [Google Drive-Like System](https://github.com/amit3miz-gif/Google-Drive-like-system)
+B.Sc. in Computer Science and Biological Data Science (Bar-Ilan University) · MBA student, Honors Program
+
+[LinkedIn](https://www.linkedin.com/in/amit-mizrahi-881615273/)
 
 </div>
 
@@ -12,39 +14,22 @@
 
 ## About
 
-Background in data-driven research and software projects, complemented by leadership and operational experience as an IDF Operations & Training Officer. Interested in data, product, and technology roles across biotech, pharma, and high-tech.
+I turn messy data into clear answers and recommendations. My background combines a year-long data research project on large clinical datasets, statistics and machine learning coursework, and leadership experience as an IDF Operations & Training Officer. I'm looking for a junior Data Analyst / Business Data Analyst role.
 
 ## Featured Projects
 
 ### 🫁 Lung Cancer Survival Prediction
+Senior B.Sc. project (Bartal Lab, Bar-Ilan University, with University of Miami researchers). Built survival models for 379 lung-cancer patients from the All of Us Research Program and compared a regularized Cox model with graph neural networks using shared 5-fold cross-validation. The simpler Cox model performed best.
+**Python · Survival Analysis · Machine Learning · PyTorch Geometric**
+➡️ [View project](https://github.com/amit3miz-gif/Lung-cancer-survival)
 
-Senior Bioinformatics project at Bar-Ilan University, developed in Bartal Lab in collaboration with University of Miami researchers.
+### ☁️ Google Drive-Style File Management System
+Team project (Advanced Systems Programming course): mobile, web and backend components for a file manager with browsing, sharing, permissions and authentication. Developed with Git feature branches, code review and JIRA.
+**React · React Native · Node.js · MongoDB · C++ · Docker**
+➡️ [View project](https://github.com/amit3miz-gif/Google-Drive-like-system)
 
-- Worked with clinical and biological data from the All of Us Research Program.
-- Developed and evaluated Cox survival models and graph neural networks on a heterogeneous knowledge graph.
-- Compared models using shared 5-fold cross-validation; the regularized Tabular Cox model achieved the strongest overall performance.
-- Technologies and methods: **Python, Survival Analysis, Machine Learning, GNNs, Knowledge Graphs, PyTorch Geometric**.
+## Skills
 
-➡️ **[View project repository](https://github.com/amit3miz-gif/Lung-cancer-survival)**
-
-### ☁️ Google Drive-Like File Management System
-
-Full-stack project developed as part of the Advanced Systems Programming course at Bar-Ilan University.
-
-- Built mobile, web, backend, and storage components for a Google Drive-like file-management system.
-- Implemented file and folder browsing, navigation, viewing, editing, sharing, permissions, and authentication flows.
-- Developed in a team using Git and JIRA.
-- Technologies: **React, React Native, Node.js, MongoDB, REST APIs, C++, Docker**.
-
-➡️ **[View project repository](https://github.com/amit3miz-gif/Google-Drive-like-system)**
-
-## Technical Background
-
-**Programming & Data:** Python · SQL · Java · C++  
-**Bioinformatics & Analytics:** Machine Learning · Statistical Analysis · Genomics · NGS/Sequencing · Single-Cell Analysis · Knowledge Graphs  
-**Development & Tools:** React · React Native · Node.js · MongoDB · REST APIs · Git · Linux · JIRA · Docker  
-**AI:** Generative AI tools and AI-assisted research, analysis, coding, and workflow optimization
-
----
-
-This repository serves as a central portfolio linking to selected academic and technical projects.
+**Data & Analysis:** SQL · Python (pandas, NumPy) · Statistical analysis · Hypothesis testing · Data visualization · Data cleaning
+**Modeling:** Machine Learning · Survival analysis · Model evaluation and cross-validation
+**Tools:** Git · Jupyter / Google Colab · Linux · Docker · JIRA
